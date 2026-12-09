@@ -1,6 +1,7 @@
 """Sample-only Streamlit research dashboard for the calibrated GRID pilot."""
 
 import json
+import logging
 import os
 import time
 from pathlib import Path
@@ -318,7 +319,7 @@ def methods():
 def main():
     st.set_page_config(page_title=f"{TITLE} · Visual speech research", layout="wide")
     st.markdown(CSS, unsafe_allow_html=True)
-    root = Path(os.environ.get("FORENSICML_PUBLIC_ASSETS", "assets")).resolve()
+    root = Path(os.environ.get("FORENSICML_PUBLIC_ASSETS", Path(__file__).with_name("assets"))).resolve()
     st.markdown("""<header class="dashboard-heading">
         <div class="project">FORENSICML-01 / GRID RESEARCH DEMONSTRATION</div>
         <h1>Visual speech reconstruction</h1>
@@ -327,6 +328,7 @@ def main():
     try:
         samples, metrics, robustness = read_assets(root)
     except (OSError, ValueError, KeyError):
+        logging.getLogger(__name__).exception("Approved deployment assets could not be verified")
         st.error("The approved sample set or verified model assets are unavailable.")
         return
     clean = metrics["conditions"]["clean"]
