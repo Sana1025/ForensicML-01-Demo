@@ -1,0 +1,49 @@
+{
+  "samples": [
+    {
+      "id": "pbai2s",
+      "label": "Clip 01 \u00b7 pbai2s",
+      "speaker": 4,
+      "text": "place blue at i two soon",
+      "inference": "pbai2s.mkv",
+      "preview": "pbai2s.mp4",
+      "source_member": "s4/pbai2s.mpg",
+      "source_sha256": "3e478de2819cad4e6894f9f6dca08a2815fdcbf406b776588e3255a200067b66"
+    },
+    {
+      "id": "swab5p",
+      "label": "Clip 02 \u00b7 swab5p",
+      "speaker": 4,
+      "text": "set white at b five please",
+      "inference": "swab5p.mkv",
+      "preview": "swab5p.mp4",
+      "source_member": "s4/swab5p.mpg",
+      "source_sha256": "a495ec6f523f6fbeb5f0b4188fea8bb6df69175426029fdb74d68d055cac8f5f"
+    },
+    {
+      "id": "sbwh4s",
+      "label": "Clip 03 \u00b7 sbwh4s",
+      "speaker": 4,
+      "text": "set blue with h four soon",
+      "inference": "sbwh4s.mkv",
+      "preview": "sbwh4s.mp4",
+      "source_member": "s4/sbwh4s.mpg",
+      "source_sha256": "37ed25e6835eb010e8f165a4494f923fc1e4c158e4fe3e5cd3173b43ee0cfc92"
+    }
+  ],
+  "source_checkpoint_sha256": "bcea3ddb97cf0fa986c1c152ab0761f436a31feebc1499ab223d7eae13197752",
+  "sha256": {
+    "calibration.json": "2109e112dbd1586d2b8279fe5740dd36fda9dfdeb42a0d3575e88c7dd75f31d8",
+    "comparison.csv": "ff61000bb333fd61bdff7807084db3062bba2d6ab9b3e3522e01e5d221e824e8",
+    "metrics.json": "b276b4f2ee045635d1dc7678fa2c23a63d582e1b24312ea7ca57b56bd0e20a4b",
+    "pbai2s.mkv": "28744e4c2ce79d7242fbd1cf993ea986bbcbebe3045f6fb9a39a96140ea0827a",
+    "pbai2s.mp4": "dcd50249dff5bf912ddd9c7e450355842ea43f78498902333dac41d3e3309810",
+    "pilot.pt": "f299317e2fee6b5c9ada91a990269b068aba3425f083e67936ccf1dd3eeea8d2",
+    "robustness.json": "771939a60e55bb020a1c40fa4732e5f60a315ac538f61674a3ff36ee0431153b",
+    "sbwh4s.mkv": "64d42e9a82d4a119822207f6bad9b9e7aeec2e8658782d4b78ea265b4ae9f42d",
+    "sbwh4s.mp4": "a4853c05ec7e2f4b734640985310f038012c0c64c93b300ae987113ed9cf68f2",
+    "swab5p.mkv": "5ebcc3924f4cc43d457079a53b19801aa7fc82c838f5e2b6002e53e4e745b211",
+    "swab5p.mp4": "012a6ae7cf82713d2c745508103cf392b8bfe5e232aa2d962aa9ef2ba4683c14",
+    "yunet.onnx": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4"
+  }
+}
